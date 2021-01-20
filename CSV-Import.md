@@ -13,7 +13,7 @@ Details about the CSV import
 | ExpectedResponseBody  |   |
 | ExpectedStatusCode  |   |
 | FollowRedirects  |   |
-| VerifySsl  | `true|false` |
+| VerifySsl  | `true\|false` |
 | EnableNotifications  |   |
 | NotifyAfterNumberOfFailures  |   |
 | ContinuouslySendNotifications  |   |
